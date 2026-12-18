@@ -12,7 +12,9 @@ DESCRIPTION
 
 PROJECTS
        <a href="https://github.com/mertyuks3l/kivi">kivi</a>          Redis-compatible key-value server, written from
-                     scratch in C
+                     scratch in C, <a href="https://kivi.mert-yuksel.com">try it</a> in the browser
+       <a href="https://github.com/mertyuks3l/incir">incir</a>         RISC-V emulator, assembler and disassembler in C,
+                     <a href="https://incir.mert-yuksel.com">try it</a> in the browser
        <a href="https://github.com/mertyuks3l/sShot">sShot</a>         Minimalist screenshot tool for Wayland and X11
                      (C, SDL3)
        <a href="https://github.com/mertyuks3l/Ghostline3D">Ghostline3D</a>   Low-poly cyberpunk stealth game (Unity)
