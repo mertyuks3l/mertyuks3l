@@ -16,7 +16,7 @@ PROJECTS
        <a href="https://github.com/mertyuks3l/incir">incir</a>         RISC-V emulator, assembler and disassembler in C,
                      <a href="https://incir.mert-yuksel.com">try it</a> in the browser
        <a href="https://github.com/mertyuks3l/sShot">sShot</a>         Minimalist screenshot tool for Wayland and X11
-                     (C, SDL3), <a href="https://sshot.mert-yuksel.com">try it</a> in the browser
+                     (C, SDL3), <a href="https://sshot.mert-yuksel.com">see</a> the website
        <a href="https://github.com/mertyuks3l/Ghostline3D">Ghostline3D</a>   Low-poly cyberpunk stealth game (Unity)
        <a href="https://github.com/mertyuks3l/exam-dates">exam-dates</a>    My exam countdown dashboard, live at
                      <a href="https://exams.mert-yuksel.com">exams.mert-yuksel.com</a>
